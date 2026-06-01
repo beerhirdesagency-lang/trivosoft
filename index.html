@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trivosoft — AI implementatie voor het MKB</title>
+<meta name="description" content="Trivosoft implementeert AI in jouw bedrijf. Binnen 4 weken elimineer je handmatig werk en bespaar je direct geld.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+
+<div class="glow glow-1"></div>
+<div class="glow glow-2"></div>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" id="nav">
+  <div class="nav-inner container">
+    <a href="#top" class="brand"><svg class="mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="13.5" y="9.5" width="20" height="20" rx="6" transform="rotate(45 23.5 19.5)" fill="#A78BFA" fill-opacity=".55"/><rect x="6.5" y="11" width="20" height="20" rx="6" transform="rotate(45 16.5 21)" fill="#7C3AED"/></svg>Trivosoft</a>
+    <div class="nav-links">
+      <a href="#werkwijze">Werkwijze</a>
+      <div class="nav-item">
+        <a href="#diensten" class="nav-dd-trigger">Diensten <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <div class="nav-dd">
+          <div class="nav-dd-panel">
+            <a class="dd-link" href="diensten/ai-agents.html"><span class="dd-ic"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/><circle cx="8.5" cy="16" r="1"/><circle cx="15.5" cy="16" r="1"/></svg></span><span class="dd-txt"><b>AI Agents</b><small>Assistenten die zelfstandig taken uitvoeren</small></span></a>
+            <a class="dd-link" href="diensten/email-automatisering.html"><span class="dd-ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg></span><span class="dd-txt"><b>E-mailautomatisering</b><small>Mails automatisch sorteren en beantwoorden</small></span></a>
+            <a class="dd-link" href="diensten/ai-chatbot.html"><span class="dd-ic"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span class="dd-txt"><b>AI Chatbot &amp; klantenservice</b><small>80% van de vragen 24/7 beantwoord</small></span></a>
+            <a class="dd-link" href="diensten/crm-klantbeheer.html"><span class="dd-ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="dd-txt"><b>CRM &amp; klantbeheer</b><small>Leads en follow-ups automatisch bijgewerkt</small></span></a>
+            <a class="dd-link" href="diensten/offertes-documenten.html"><span class="dd-ic"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span><span class="dd-txt"><b>Offertes &amp; documenten</b><small>Professionele offertes in seconden</small></span></a>
+            <a class="dd-link" href="diensten/factuurverwerking.html"><span class="dd-ic"><svg viewBox="0 0 24 24"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><span class="dd-txt"><b>Factuurverwerking</b><small>Facturen automatisch uitgelezen en geboekt</small></span></a>
+            <a class="dd-link" href="diensten/bedrijfsautomatisering.html"><span class="dd-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><span class="dd-txt"><b>Bedrijfsautomatisering op maat</b><small>Unieke workflows in je eigen systemen</small></span></a>
+          </div>
+        </div>
+      </div>
+      <a href="#projecten">Projecten</a>
+      <a href="#team">Team</a>
+      <a href="#over">Over ons</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-ghost">Contact</a>
+      <a href="tel:+31640924553" class="nav-call" aria-label="Bel ons: +31 6 40 92 45 53" title="Bel ons">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu openen"><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#werkwijze">Werkwijze</a>
+  <a href="#diensten">Diensten</a>
+  <a href="#projecten">Projecten</a>
+  <a href="#team">Team</a>
+  <a href="#over">Over ons</a>
+  <a href="tel:+31640924553" class="btn btn-primary btn-lg">Bel ons: 06 40 92 45 53</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<header class="hero" id="top">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1 class="reveal">
+          <span class="line">AI is geen vraag meer,</span>
+          <span class="line">maar een hoe.</span>
+          <span class="line">De meeste organisaties</span>
+          <span class="line">lopen vast bij dat hoe.</span>
+          <span class="line">Wij niet.</span>
+        </h1>
+        <p class="sub reveal">We implementeren AI met een helder stappenplan dat zich al bewezen heeft. Binnen 4 weken draait er een werkende AI-basis die jouw organisatie elke dag tijd en geld bespaart.</p>
+        <form class="hero-scan reveal" id="scanForm" novalidate>
+          <label class="scan-field">
+            <svg class="scan-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <input id="scanUrl" type="text" inputmode="url" autocomplete="off" placeholder="Vul je website-URL in" aria-label="Website van je bedrijf">
+          </label>
+          <button type="submit" class="btn btn-primary btn-lg">Start <span class="arr">→</span></button>
+        </form>
+        <p class="scan-error" id="scanError" role="alert"></p>
+        <div class="scan-proof reveal">
+          <div class="faces" aria-hidden="true">
+            <span class="face f1"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8.5" r="3.6"/><path d="M5 20c0-3.6 3.1-5.6 7-5.6s7 2 7 5.6z"/></svg></span>
+            <span class="face f2"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8.5" r="3.6"/><path d="M5 20c0-3.6 3.1-5.6 7-5.6s7 2 7 5.6z"/></svg></span>
+            <span class="face f3"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8.5" r="3.6"/><path d="M5 20c0-3.6 3.1-5.6 7-5.6s7 2 7 5.6z"/></svg></span>
+          </div>
+          <p><b>Groeiende organisaties</b> automatiseren hun dagelijkse werk al met Trivosoft. Ben jij de volgende?</p>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <svg class="hero-flow" viewBox="0 0 460 360" role="img" aria-label="Automatiseringsflow: binnenkomend werk wordt door AI verwerkt en automatisch afgerond">
+          <!-- connectors: base lines -->
+          <path class="flow-base" d="M81,70 C135,70 150,140 184,168"/>
+          <path class="flow-base" d="M81,180 C130,180 150,180 182,180"/>
+          <path class="flow-base" d="M81,290 C135,290 150,220 184,192"/>
+          <path class="flow-base" d="M276,168 C320,140 330,70 379,70"/>
+          <path class="flow-base" d="M278,180 C330,180 340,180 379,180"/>
+          <path class="flow-base" d="M276,192 C320,220 330,290 379,290"/>
+          <!-- connectors: flowing pulses -->
+          <path class="flow-pulse p1" d="M81,70 C135,70 150,140 184,168"/>
+          <path class="flow-pulse p2" d="M81,180 C130,180 150,180 182,180"/>
+          <path class="flow-pulse p3" d="M81,290 C135,290 150,220 184,192"/>
+          <path class="flow-pulse p4" d="M276,168 C320,140 330,70 379,70"/>
+          <path class="flow-pulse p5" d="M278,180 C330,180 340,180 379,180"/>
+          <path class="flow-pulse p6" d="M276,192 C320,220 330,290 379,290"/>
+
+          <!-- AI core glow + node -->
+          <circle class="ai-ring r-a" cx="230" cy="180" r="48"/>
+          <circle class="ai-ring r-b" cx="230" cy="180" r="48"/>
+          <circle class="ai-core" cx="230" cy="180" r="48"/>
+          <path class="ai-core-ico" transform="translate(212,150)" d="M12 1.5l2.2 7.1 7.1 2.2-7.1 2.2L12 22.5l-2.2-7.1L2.7 13.2l7.1-2.2z"/>
+          <text class="ai-label" x="230" y="214">AI</text>
+
+          <!-- input tiles -->
+          <g>
+            <rect class="flow-tile" x="35" y="47" width="46" height="46" rx="13"/>
+            <g class="flow-ico in" transform="translate(46,58)"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></g>
+          </g>
+          <g>
+            <rect class="flow-tile" x="35" y="157" width="46" height="46" rx="13"/>
+            <g class="flow-ico in" transform="translate(46,168)"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></g>
+          </g>
+          <g>
+            <rect class="flow-tile" x="35" y="267" width="46" height="46" rx="13"/>
+            <g class="flow-ico in" transform="translate(46,278)"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></g>
+          </g>
+
+          <!-- output tiles -->
+          <g>
+            <rect class="flow-tile" x="379" y="47" width="46" height="46" rx="13"/>
+            <g class="flow-ico out" transform="translate(390,58)"><polyline points="20 6 9 17 4 12"/></g>
+          </g>
+          <g>
+            <rect class="flow-tile" x="379" y="157" width="46" height="46" rx="13"/>
+            <g class="flow-ico out" transform="translate(390,168)"><polyline points="20 6 9 17 4 12"/></g>
+          </g>
+          <g>
+            <rect class="flow-tile" x="379" y="267" width="46" height="46" rx="13"/>
+            <g class="flow-ico out" transform="translate(390,278)"><polyline points="20 6 9 17 4 12"/></g>
+          </g>
+
+          <!-- labels -->
+          <text class="flow-label" x="58" y="338">Binnenkomend</text>
+          <text class="flow-label" x="402" y="338">Afgerond</text>
+        </svg>
+        <div class="flow-cap">Van binnenkomend werk naar afgerond — automatisch.</div>
+      </div>
+    </div>
+
+    <!-- social proof -->
+    <div class="proof reveal">
+      <div class="proof-label">Gebouwd op de tools die werken</div>
+      <div class="logos">
+        <span>Make</span><span>n8n</span><span>OpenAI</span><span>Claude</span><span>Zapier</span>
+      </div>
+    </div>
+
+    <!-- stats -->
+    <div class="stats">
+      <div class="stat reveal"><div class="num" data-count="20" data-suffix="+">0</div><div class="lbl">Industrieën bediend</div></div>
+      <div class="stat reveal"><div class="num" data-count="500" data-suffix="+">0</div><div class="lbl">Automatiseringen gebouwd</div></div>
+      <div class="stat reveal"><div class="num" data-prefix="€" data-count="2" data-suffix="M+">0</div><div class="lbl">Bespaard voor klanten</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== SERVICES ===== -->
+<section id="diensten" style="background:var(--bg-2)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Diensten</span>
+      <h2>Wat wij voor jou bouwen</h2>
+      <p>Concrete AI-oplossingen die direct tijd en geld besparen — geen experimenten, maar werkende systemen.</p>
+    </div>
+    <div class="svc-grid">
+      <!-- card template repeated -->
+      <article class="card svc reveal">
+        <div class="card-glow"></div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/><circle cx="8.5" cy="16" r="1"/><circle cx="15.5" cy="16" r="1"/></svg></div>
+        <h3>AI Agents</h3>
+        <p>Slimme assistenten die zelfstandig taken uitvoeren in je systemen — van data opzoeken tot acties afronden, zonder dat jij erbij hoeft.</p>
+        <a href="#scan" class="more">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <article class="card svc reveal">
+        <div class="card-glow"></div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg></div>
+        <h3>E-mailautomatisering</h3>
+        <p>AI sorteert, beantwoordt en routeert inkomende mails. Je inbox blijft leeg, klanten krijgen direct antwoord.</p>
+        <a href="#scan" class="more">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <article class="card svc reveal">
+        <div class="card-glow"></div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>AI Chatbot &amp; klantenservice</h3>
+        <p>Een chatbot getraind op jouw kennis beantwoordt 80% van de vragen. 24/7, in jouw tone of voice.</p>
+        <a href="#scan" class="more">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <article class="card svc reveal">
+        <div class="card-glow"></div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>CRM &amp; klantbeheer</h3>
+        <p>Leads, afspraken en follow-ups automatisch bijgewerkt en gepland. Geen dubbel werk, geen vergeten opvolging.</p>
+        <a href="#scan" class="more">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <article class="card svc reveal">
+        <div class="card-glow"></div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg></div>
+        <h3>Offertes &amp; documenten</h3>
+        <p>Genereer professionele offertes en voorstellen in seconden, op basis van jouw templates en huisstijl.</p>
+        <a href="#scan" class="more">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <article class="card svc reveal">
+        <div class="card-glow"></div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h3>Factuurverwerking</h3>
+        <p>Inkomende facturen worden automatisch uitgelezen, gecontroleerd en in je boekhouding geplaatst. Foutloos.</p>
+        <a href="#scan" class="more">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <article class="card svc reveal">
+        <div class="card-glow"></div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+        <h3>Bedrijfsautomatisering op maat</h3>
+        <p>Heb je een uniek proces? Wij koppelen je bestaande systemen en bouwen een AI-workflow die er naadloos in past.</p>
+        <a href="#scan" class="more">Meer info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WERKWIJZE ===== -->
+<section id="werkwijze">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Werkwijze</span>
+      <h2>Van scan tot resultaat in 4 weken</h2>
+      <p>Een heldere, voorspelbare aanpak. Jij hoeft je nergens druk om te maken, wij regelen alles.</p>
+    </div>
+
+    <!-- scroll-driven value graph with milestones -->
+    <div class="wf" id="wfChart">
+      <div class="wf-figure">
+        <span class="v"><span id="wfVal">0</span></span>
+        <span class="u">uur per week bespaard na 4 weken</span>
+      </div>
+      <svg class="wf-graph" viewBox="0 0 880 240" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <clipPath id="wfClip"><rect id="wfClipRect" x="0" y="0" width="0" height="240"/></clipPath>
+        </defs>
+        <line class="wf-grid" x1="0" y1="70" x2="880" y2="70"/>
+        <line class="wf-grid" x1="0" y1="140" x2="880" y2="140"/>
+        <line class="wf-grid" x1="0" y1="210" x2="880" y2="210"/>
+        <path class="wf-area" clip-path="url(#wfClip)" d="M110,200 C190,193 250,170 330,160 C420,149 470,118 550,100 C640,80 700,62 770,40 L770,220 L110,220 Z"/>
+        <path class="wf-line" id="wfLine" d="M110,200 C190,193 250,170 330,160 C420,149 470,118 550,100 C640,80 700,62 770,40"/>
+        <circle class="wf-node" id="wfN1" cx="110" cy="200" r="6"/>
+        <circle class="wf-node" id="wfN2" cx="330" cy="160" r="6"/>
+        <circle class="wf-node" id="wfN3" cx="550" cy="100" r="6"/>
+        <circle class="wf-node" id="wfN4" cx="770" cy="40" r="6"/>
+        <circle class="wf-dot" id="wfDot" cx="110" cy="200" r="5"/>
+      </svg>
+      <div class="wf-steps">
+        <div class="wf-step">
+          <span class="n">01</span>
+          <span class="wk">Week 1</span>
+          <h3>Gratis Besparingsscan</h3>
+          <p>Wij brengen jouw processen in kaart en identificeren waar AI direct waarde levert.</p>
+        </div>
+        <div class="wf-step">
+          <span class="n">02</span>
+          <span class="wk">Week 1</span>
+          <h3>Voorstel op maat</h3>
+          <p>Een concreet plan met heldere ROI-berekening. Je weet vooraf precies wat het oplevert.</p>
+        </div>
+        <div class="wf-step">
+          <span class="n">03</span>
+          <span class="wk">Week 2–3</span>
+          <h3>Bouwen &amp; implementeren</h3>
+          <p>Wij bouwen, testen en integreren het systeem. Jij hoeft niks te doen.</p>
+        </div>
+        <div class="wf-step">
+          <span class="n">04</span>
+          <span class="wk">Week 4</span>
+          <h3>Live &amp; besparen</h3>
+          <p>Binnen 4 weken draait het systeem en bespaar je direct tijd en geld.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projecten" style="background:var(--bg-2)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Projecten</span>
+      <h2>Bedrijven die wij al hebben getransformeerd</h2>
+      <p>Van bouwbedrijf tot zorginstelling — concrete resultaten in uiteenlopende branches.</p>
+    </div>
+    <div class="cases">
+      <article class="card case reveal"><div class="card-glow"></div>
+        <span class="tag">Bouw</span>
+        <div class="result">Offertes die <b>3 dagen</b> kostten gaan nu in <b>10 minuten</b> de deur uit.</div>
+        <a href="#scan" class="more">Bekijk case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+      <article class="card case reveal"><div class="card-glow"></div>
+        <span class="tag">Accountancy</span>
+        <div class="result">Factuurverwerking <b>volledig geautomatiseerd</b> — 22 uur per week bespaard.</div>
+        <a href="#scan" class="more">Bekijk case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+      <article class="card case reveal"><div class="card-glow"></div>
+        <span class="tag">Makelaardij</span>
+        <div class="result">AI beantwoordt <b>80% van de bezichtigingsvragen</b> automatisch en plant afspraken.</div>
+        <a href="#scan" class="more">Bekijk case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+      <article class="card case reveal"><div class="card-glow"></div>
+        <span class="tag">Zorg</span>
+        <div class="result">Patiëntintake en rapportages <b>50% sneller</b>, meer tijd voor de cliënt.</div>
+        <a href="#scan" class="more">Bekijk case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+      <article class="card case reveal"><div class="card-glow"></div>
+        <span class="tag">Juridisch</span>
+        <div class="result">Contracten <b>automatisch opgesteld en gecontroleerd</b> — uren werk per dossier bespaard.</div>
+        <a href="#scan" class="more">Bekijk case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+      <article class="card case reveal"><div class="card-glow"></div>
+        <span class="tag">Retail</span>
+        <div class="result">Klantenservice-chatbot verwerkt <b>1.200+ vragen per maand</b> zonder wachttijd.</div>
+        <a href="#scan" class="more">Bekijk case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ROI CTA ===== -->
+<section id="scan" class="roi-band">
+  <div class="container">
+    <div class="roi reveal">
+      <div class="roi-content">
+        <h2>Hoeveel geld verspilt jouw bedrijf aan handmatig werk?</h2>
+        <p>Doe de gratis Besparingsscan. Binnen 2 minuten zie je je 3 duurste handmatige processen en wat AI je per jaar oplevert. In euro's, niet in beloftes.</p>
+        <a href="#contact" class="btn btn-lg">Bereken mijn besparing →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="team" style="background:var(--bg-2)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Reviews</span>
+      <h2>Wat klanten over ons zeggen</h2>
+      <p>Ondernemers die handmatig werk achter zich lieten en nu meer overhouden — aan tijd én geld.</p>
+    </div>
+    <div class="tst-grid">
+      <article class="card tst reveal"><div class="card-glow"></div>
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+        </div>
+        <blockquote>"Binnen drie weken stond ons offertesysteem live. We winnen nu opdrachten die we vroeger misten door trage reacties."</blockquote>
+        <div class="who"><div class="ph">MV</div><div><div class="name">Mark Verhoeven</div><div class="role">Directeur · Verhoeven Bouw</div></div></div>
+      </article>
+
+      <article class="card tst reveal"><div class="card-glow"></div>
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+        </div>
+        <blockquote>"De factuurverwerking draait volledig vanzelf. Ik bespaar zeker twee dagen per week en maak nul fouten meer."</blockquote>
+        <div class="who"><div class="ph">SK</div><div><div class="name">Sanne Koster</div><div class="role">Eigenaar · Koster Administratie</div></div></div>
+      </article>
+
+      <article class="card tst reveal"><div class="card-glow"></div>
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+        </div>
+        <blockquote>"Onze chatbot vangt de meeste klantvragen op. Het team kan zich eindelijk op de complexe zaken richten."</blockquote>
+        <div class="who"><div class="ph">DJ</div><div><div class="name">David Jansen</div><div class="role">Operations · Jansen Retail Group</div></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="over">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Veelgestelde vragen</span>
+      <h2>Goed om te weten</h2>
+      <p>De vragen die ondernemers ons het vaakst stellen voordat ze starten.</p>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq reveal">
+        <button class="faq-q" aria-expanded="false">Wat kost een AI implementatie?<span class="ic"></span></button>
+        <div class="faq-a"><div class="faq-a-inner"><p>Een implementatie start vanaf €750 voor een afgebakend proces. Na de gratis scan ontvang je een vaste prijs met een concrete ROI-berekening, zodat je vooraf precies weet wat het kost én oplevert. Geen verrassingen achteraf.</p></div></div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" aria-expanded="false">Wat als het niet werkt?<span class="ic"></span></button>
+        <div class="faq-a"><div class="faq-a-inner"><p>Simpel: draait jouw systeem na 4 weken niet live zoals afgesproken, dan betaal je niets. Geen kleine lettertjes, geen gedoe. Het risico ligt bij ons, niet bij jou. Daarom nemen we ook maar een beperkt aantal projecten per maand aan, zodat we die belofte ook echt kunnen waarmaken.</p></div></div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" aria-expanded="false">Hoe lang duurt een implementatie?<span class="ic"></span></button>
+        <div class="faq-a"><div class="faq-a-inner"><p>De meeste oplossingen staan binnen 4 weken live. Eenvoudige automatiseringen draaien soms al na een week, complexe maatwerk-workflows kunnen iets langer duren. We spreken vooraf een heldere planning af.</p></div></div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" aria-expanded="false">Hebben wij technische kennis nodig?<span class="ic"></span></button>
+        <div class="faq-a"><div class="faq-a-inner"><p>Nee. Wij bouwen, integreren en onderhouden alles. Jij ontvangt een werkend systeem en een korte uitleg voor je team. Geen developers, geen ingewikkelde dashboards — gewoon iets dat werkt.</p></div></div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" aria-expanded="false">Welke tools gebruiken jullie?<span class="ic"></span></button>
+        <div class="faq-a"><div class="faq-a-inner"><p>We werken met bewezen platformen als Make, n8n, Zapier, OpenAI en Claude, gecombineerd met jouw bestaande software (CRM, boekhouding, e-mail). We kiezen altijd de tool die het beste bij jouw situatie past — geen vendor lock-in.</p></div></div>
+      </div>
+      <div class="faq reveal">
+        <button class="faq-q" aria-expanded="false">Werken jullie met alle bedrijfsgroottes?<span class="ic"></span></button>
+        <div class="faq-a"><div class="faq-a-inner"><p>We richten ons op het MKB — van zzp'er tot bedrijven met enkele honderden medewerkers. Juist daar levert AI-automatisering de snelste en grootste winst op, omdat veel processen nog handmatig gebeuren.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" style="padding-bottom:80px">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Klaar om te starten?</h2>
+        <p>Je begint met een gratis Besparingsscan. Daarna ontvang je een vast voorstel met prijs en ROI-berekening. Geen verrassingen. Implementaties vanaf €750, live binnen 4 weken, of je betaalt niets. We reageren binnen één werkdag.</p>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg></div>
+          <div class="meta"><small>E-mail</small><span>hello@trivosoft.nl</span></div>
+        </div>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div class="meta"><small>Telefoon</small><span>+31 (0)20 123 45 67</span></div>
+        </div>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="meta"><small>Locatie</small><span>Amsterdam, Nederland</span></div>
+        </div>
+      </div>
+
+      <form class="form reveal" id="contactForm" novalidate>
+        <div class="row2">
+          <div class="field"><label for="naam">Naam</label><input id="naam" type="text" placeholder="Jouw naam" required></div>
+          <div class="field"><label for="email">E-mail</label><input id="email" type="email" placeholder="jij@bedrijf.nl" required></div>
+        </div>
+        <div class="field"><label for="bedrijf">Bedrijf</label><input id="bedrijf" type="text" placeholder="Bedrijfsnaam"></div>
+        <div class="field"><label for="bericht">Bericht</label><textarea id="bericht" rows="4" placeholder="Vertel kort over je processen of vraag…"></textarea></div>
+        <button type="submit" class="btn btn-primary btn-lg">Verstuur aanvraag <span class="arr">→</span></button>
+        <div class="form-success" id="formSuccess">Bedankt! We nemen binnen één werkdag contact met je op.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="brand"><svg class="mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="13.5" y="9.5" width="20" height="20" rx="6" transform="rotate(45 23.5 19.5)" fill="#A78BFA" fill-opacity=".55"/><rect x="6.5" y="11" width="20" height="20" rx="6" transform="rotate(45 16.5 21)" fill="#7C3AED"/></svg>Trivosoft</a>
+        <p>AI is geen vraag meer, maar een hoe. De meeste organisaties lopen vast bij dat hoe. Wij niet.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Diensten</h4>
+          <a href="#diensten">Offertes &amp; documenten</a>
+          <a href="#diensten">E-mail automatisering</a>
+          <a href="#diensten">Factuurverwerking</a>
+          <a href="#diensten">AI chatbot</a>
+        </div>
+        <div class="foot-col">
+          <h4>Bedrijf</h4>
+          <a href="#werkwijze">Werkwijze</a>
+          <a href="#projecten">Projecten</a>
+          <a href="#over">Over ons</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="foot-col">
+          <h4>Start</h4>
+          <a href="#scan">Gratis Besparingsscan</a>
+          <a href="#contact">Aanvraag</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="copy">© 2025 Trivosoft. Alle rechten voorbehouden.</div>
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zm7.5 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.6c0-1.57-.03-3.6-2.2-3.6-2.2 0-2.54 1.72-2.54 3.48V23h-4V8z"/></svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.24 2H21.5l-7.5 8.57L23 22h-6.9l-5.4-7.06L4.5 22H1.24l8.02-9.17L1 2h7.08l4.88 6.46L18.24 2zm-1.21 18h1.81L7.06 3.9H5.12L17.03 20z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Lenis + GSAP ===== -->
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- Lenis smooth scroll (driven by GSAP ticker) ---- */
+  let lenis = null;
+  if(!reduce && window.Lenis){
+    lenis = new Lenis({ lerp:0.09, wheelMultiplier:1, anchors:false });
+    if(window.gsap && window.ScrollTrigger){
+      gsap.registerPlugin(ScrollTrigger);
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add((t)=> lenis.raf(t*1000));
+      gsap.ticker.lagSmoothing(0);
+    } else {
+      function raf(t){ lenis.raf(t); requestAnimationFrame(raf); }
+      requestAnimationFrame(raf);
+    }
+  }
+
+  /* ---- smooth anchor scroll ---- */
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', e=>{
+      const id = a.getAttribute('href');
+      if(id.length<2) return;
+      const el = document.querySelector(id);
+      if(!el) return;
+      e.preventDefault();
+      closeMenu();
+      if(lenis){ lenis.scrollTo(el, { offset:-90, duration:1.1 }); }
+      else { el.scrollIntoView({behavior:reduce?'auto':'smooth'}); }
+    });
+  });
+
+  /* ---- nav scrolled state + dark-section detection ---- */
+  const nav = document.getElementById('nav');
+  const darkSections = Array.from(document.querySelectorAll('.roi-band'));
+  const navMid = 24; // half of nav height
+  const onScroll = ()=>{
+    nav.classList.toggle('scrolled', window.scrollY > 30);
+    const overDark = darkSections.some(s=>{ const r=s.getBoundingClientRect(); return r.top<=navMid && r.bottom>=navMid; });
+    nav.classList.toggle('nav-dark', overDark);
+  };
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  /* ---- mobile menu ---- */
+  const toggle = document.getElementById('menuToggle');
+  const menu = document.getElementById('mobileMenu');
+  function closeMenu(){ toggle.classList.remove('open'); menu.classList.remove('open'); document.body.style.overflow=''; }
+  toggle.addEventListener('click', ()=>{
+    const open = toggle.classList.toggle('open');
+    menu.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+
+  /* ---- reveal on scroll ---- */
+  const reveals = document.querySelectorAll('.reveal');
+  if(reduce){
+    reveals.forEach(el=>el.classList.add('is-visible'));
+  } else if(window.gsap && window.ScrollTrigger){
+    // group by parent for natural stagger
+    reveals.forEach(el=>{
+      gsap.to(el, {
+        opacity:1, y:0, duration:0.85, ease:'power3.out',
+        scrollTrigger:{ trigger:el, start:'top 88%', once:true }
+      });
+    });
+    // stagger siblings within grids
+    document.querySelectorAll('.svc-grid, .cases, .tst-grid, .steps, .stats').forEach(grid=>{
+      const items = grid.querySelectorAll('.reveal');
+      items.forEach((el,i)=>{
+        if(el._st) el._st.kill();
+        gsap.set(el,{opacity:0,y:26});
+        gsap.to(el,{opacity:1,y:0,duration:0.8,ease:'power3.out',delay:(i%4)*0.06,
+          scrollTrigger:{trigger:grid,start:'top 82%',once:true}});
+      });
+    });
+  } else {
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('is-visible'); io.unobserve(en.target);} });
+    },{threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+    reveals.forEach(el=>io.observe(el));
+  }
+
+  /* ---- werkwijze scroll-driven graph ---- */
+  (function(){
+    const chart = document.getElementById('wfChart');
+    if(!chart) return;
+    const line = document.getElementById('wfLine');
+    const clipRect = document.getElementById('wfClipRect');
+    const dot = document.getElementById('wfDot');
+    const valEl = document.getElementById('wfVal');
+    const steps = Array.from(document.querySelectorAll('.wf-step'));
+    const nodes = ['wfN1','wfN2','wfN3','wfN4'].map(id=>document.getElementById(id));
+    const thresholds = [0.05, 0.36, 0.66, 0.95];
+    const TARGET = 20, FULLW = 880;
+    const len = line.getTotalLength();
+    line.style.strokeDasharray = len;
+
+    function apply(p){
+      line.style.strokeDashoffset = (len * (1 - p)).toFixed(2);
+      clipRect.setAttribute('width', (FULLW * p).toFixed(1));
+      const pt = line.getPointAtLength(len * Math.max(p, 0.0001));
+      dot.setAttribute('cx', pt.x.toFixed(1));
+      dot.setAttribute('cy', pt.y.toFixed(1));
+      valEl.textContent = Math.round(p * TARGET);
+      steps.forEach((s, i)=> s.classList.toggle('active', p >= thresholds[i]));
+      nodes.forEach((n, i)=> n.classList.toggle('active', p >= thresholds[i]));
+    }
+
+    if(reduce || !(window.gsap && window.ScrollTrigger)){
+      apply(1);
+    } else {
+      line.style.strokeDashoffset = len;
+      apply(0);
+      ScrollTrigger.create({
+        trigger: chart,
+        start: 'center center',
+        end: '+=900',
+        pin: true,
+        pinSpacing: true,
+        anticipatePin: 1,
+        scrub: 0.6,
+        invalidateOnRefresh: true,
+        onUpdate: (self)=> apply(self.progress),
+        onLeaveBack: ()=> apply(0)
+      });
+    }
+  })();
+
+  /* ---- count-up stats ---- */
+  function countUp(el){
+    const target = parseFloat(el.dataset.count);
+    const prefix = el.dataset.prefix || '';
+    const suffix = el.dataset.suffix || '';
+    const dur = 1500, t0 = performance.now();
+    function frame(now){
+      const p = Math.min((now-t0)/dur,1);
+      const eased = 1-Math.pow(1-p,3);
+      const val = target*eased;
+      el.textContent = prefix + (target%1===0?Math.round(val):val.toFixed(1)) + suffix;
+      if(p<1) requestAnimationFrame(frame);
+      else el.textContent = prefix + target + suffix;
+    }
+    requestAnimationFrame(frame);
+  }
+  const nums = document.querySelectorAll('.num[data-count]');
+  if(reduce){ nums.forEach(el=>el.textContent=(el.dataset.prefix||'')+el.dataset.count+(el.dataset.suffix||'')); }
+  else{
+    const io2 = new IntersectionObserver((entries)=>{
+      entries.forEach(en=>{ if(en.isIntersecting){ countUp(en.target); io2.unobserve(en.target);} });
+    },{threshold:0.6});
+    nums.forEach(el=>io2.observe(el));
+  }
+
+  /* ---- FAQ accordion ---- */
+  document.querySelectorAll('.faq-q').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const faq = btn.closest('.faq');
+      const isOpen = faq.classList.contains('open');
+      document.querySelectorAll('.faq.open').forEach(f=>{ f.classList.remove('open'); f.querySelector('.faq-q').setAttribute('aria-expanded','false'); });
+      if(!isOpen){ faq.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+    });
+  });
+
+  /* ---- hero scan form ---- */
+  const scanForm = document.getElementById('scanForm');
+  if(scanForm){
+    const scanUrl = document.getElementById('scanUrl');
+    const scanError = document.getElementById('scanError');
+    const showErr = (msg)=>{ scanError.textContent = msg; scanError.classList.add('show'); };
+    scanUrl.addEventListener('input', ()=> scanError.classList.remove('show'));
+    scanForm.addEventListener('submit', e=>{
+      e.preventDefault();
+      let v = scanUrl.value.trim().replace(/^https?:\/\//i,'').replace(/\/+$/,'');
+      if(!v || !/^[a-z0-9][a-z0-9-]*(\.[a-z0-9-]+)+/i.test(v)){
+        showErr('Vul een geldige website in, bijvoorbeeld jouwbedrijf.nl');
+        scanUrl.focus();
+        return;
+      }
+      scanError.classList.remove('show');
+      const target = document.getElementById('scan');
+      if(lenis){ lenis.scrollTo(target, { offset:-70, duration:1.1 }); }
+      else { target.scrollIntoView({behavior:reduce?'auto':'smooth'}); }
+    });
+  }
+
+  /* ---- contact form ---- */
+  const form = document.getElementById('contactForm');
+  form.addEventListener('submit', e=>{
+    e.preventDefault();
+    const naam = document.getElementById('naam');
+    const email = document.getElementById('email');
+    if(!naam.value.trim() || !email.value.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value)){
+      (!naam.value.trim()?naam:email).focus();
+      return;
+    }
+    document.getElementById('formSuccess').classList.add('show');
+    form.reset();
+    setTimeout(()=>document.getElementById('formSuccess').classList.remove('show'), 5000);
+  });
+})();
+</script>
+</body>
+</html>
